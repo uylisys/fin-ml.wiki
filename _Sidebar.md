@@ -1,7 +1,7 @@
-### Catergory 1
+2월 길드 활동 예제
 * [# 1. **awaitility 사용**]()
 * [# 2. **awaitility 사용**]()
 
-### Catergory 2
+1월 길드 활동 예제
 * [d3]()
 * [d4]()
